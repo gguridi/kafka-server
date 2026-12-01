@@ -16,7 +16,7 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@platformatic/kafka": "2.14.0",
-    "vitest": "5.0.5"
+    "@platformatic/kafka": "2.19.0",
+    "vitest": "5.1.1"
   }
 }
