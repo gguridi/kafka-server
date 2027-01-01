@@ -2,7 +2,7 @@
 
 # The download runs on the build platform, so multi-arch builds don't fetch and
 # unpack Kafka once per architecture under QEMU.
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS download
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS download
 
 ARG SCALA_VERSION="2.13"
 ARG KAFKA_VERSION="4.4.0"
